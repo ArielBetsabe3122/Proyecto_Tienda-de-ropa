@@ -7,22 +7,15 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: LandingView,
-    },
-    {
-      path: '/login',
-      name: 'login',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
-      component: () => import('../views/LoginView.vue'),
+      component: LandingView
     },
     {
       path: '/registro',
       name: 'registrar-usuario',
-      component: () => import('../views/RegistrarUsuario.vue'),
-    },
-  ],
+      // Verifica que el nombre del archivo sea exacto (RegistrarUsuario.vue)
+      component: () => import('../views/RegistrarUsuario.vue')
+    }
+  ]
 })
 
 export default router
