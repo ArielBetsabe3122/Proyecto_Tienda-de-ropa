@@ -7,6 +7,7 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
+<<<<<<< HEAD
       component: LandingView,
     },
     {
@@ -16,13 +17,23 @@ const router = createRouter({
       // this generates a separate chunk (About.[hash].js) for this route
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/LoginView.vue'),
+=======
+      component: LandingView
+>>>>>>> 65804f5d8d5f26a846caa1c5a0bc4efafc0801e1
     },
     {
       path: '/registro',
       name: 'registrar-usuario',
+<<<<<<< HEAD
       component: () => import('../views/RegistrarUsuario.vue'),
     },
   ],
+=======
+      // Verifica que el nombre del archivo sea exacto (RegistrarUsuario.vue)
+      component: () => import('../views/RegistrarUsuario.vue')
+    }
+  ]
+>>>>>>> 65804f5d8d5f26a846caa1c5a0bc4efafc0801e1
 })
 
 export default router

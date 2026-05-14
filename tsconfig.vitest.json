@@ -3,7 +3,11 @@
 
   // Override to include only test files and clear exclusions.
   // Application code imported in tests is automatically included via module resolution.
+<<<<<<< HEAD
   "include": ["src/**/__tests__/*", "env.d.ts"],
+=======
+  "include": ["src/**/__tests__/*", "env.d.ts", "src/components/LoginModal.vue"],
+>>>>>>> 65804f5d8d5f26a846caa1c5a0bc4efafc0801e1
   "exclude": [],
 
   "compilerOptions": {
