@@ -1,0 +1,29 @@
+@import './base.css';
+/* src/assets/main.css */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff; 
+  color: #111;
+  line-height: 1.6;
+}
+
+#app {
+  width: 100%;
+  max-width: 100%; 
+  margin: 0;
+  padding: 0;
+  display: block; 
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
